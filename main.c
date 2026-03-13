@@ -68,7 +68,7 @@ int main(int argc, char* argv[]) {
 					exit(0);
 				}
 				else {
-					printf("ERROR: invalid option \"%s\"\n", arg);
+					printf("ERROR: invalid option \"%s\"\nTry 'cpond --help' for more information.\n", arg);
 					exit(1);
 				}
 			}
