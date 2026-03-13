@@ -62,7 +62,11 @@ int main(int argc, char* argv[]) {
 				}
 				else if (strcmp(arg, "--fps") == 0) {
 					flag = SET_FPS;
-				}
+                }
+                else if (strcmp(arg, "--help") == 0 || strcmp(arg, "-h") == 0) {
+                    printf("Usage: cpond [OPTION]...\n  -b, --braille  toggles braille characters\n  -c, --count    number of fish\n  --fps          set fps, default is 30\n");
+                    exit(0);
+                }
 				else {
 					printf("ERROR: invalid option \"%s\"\n", arg);
 					exit(1);
